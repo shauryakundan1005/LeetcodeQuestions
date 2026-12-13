@@ -13,7 +13,7 @@ class Solution {
         if(root.val == p.val || root.val == q.val){
             return root;
         }
-        if(root.val > p.val && root.val < q.val){
+        if((root.val >= p.val && root.val <= q.val) || (root.val <= p.val && root.val >= q.val)){
             return root;
         }
         if(root.val > p.val && root.val > q.val){
